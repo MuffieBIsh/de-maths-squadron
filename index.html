@@ -161,6 +161,55 @@
     padding: 18px;
   }
 }
+/* DASHBOARD STATISTICS CARDS */
+
+#progressList .dms-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 18px 0;
+}
+
+#progressList .dms-stat {
+  background: linear-gradient(145deg,#102449,#245083);
+  color: #fff;
+  padding: 16px 10px;
+  border-radius: 15px;
+  text-align: center;
+  border-bottom: 3px solid #e6ad3c;
+  box-shadow: 0 5px 15px #10244920;
+}
+
+#progressList .dms-stat span {
+  font-size: 1.5rem;
+}
+
+#progressList .dms-stat h3 {
+  color: #ffda77;
+  font-size: 1.65rem;
+  margin: 9px 0 4px;
+}
+
+#progressList .dms-stat p {
+  color: #e6edfa;
+  font-size: .78rem;
+  margin: 0;
+}
+
+@media(max-width:400px) {
+  #progressList .dms-stats-grid {
+    gap: 6px;
+  }
+
+  #progressList .dms-stat {
+    padding: 13px 5px;
+  }
+
+  #progressList .dms-stat h3 {
+    font-size: 1.35rem;
+  }
+}
+
 </style><link rel="stylesheet" href="./dms-theme.css"></head><body><header><div class="wrap"><h1>✦ De Maths Squadron</h1><p>Learn • Practise • Improve</p></div></header><main><section id="welcomeScreen" class="welcome-screen">
   <div class="welcome-hero">
     <span class="welcome-kicker">WELCOME TO DE MATHS SQUADRON</span>
