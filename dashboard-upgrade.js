@@ -42,6 +42,8 @@ const bestScore = exams.length
 
 
 $('progressList').innerHTML = `
+<h2>Welcome back, ${studentName}! 👋</h2>
+<p>Your learning journey continues here.</p>
 <h3>📊 Learning Overview</h3>
 
 
