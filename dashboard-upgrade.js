@@ -20,6 +20,25 @@ sub.lessons.some((l,j)=>key===i+'-'+j)
 ).length;
 
 const percent = Math.round(completed/total*100);
+const averageScore = exams.length
+  ? Math.round(
+      exams.reduce((sum, e) => {
+        const score = Number(e.score) || 0;
+        const totalQuestions = Math.max(Number(e.total) || 12, 1);
+        return sum + (score / totalQuestions * 100);
+      }, 0) / exams.length
+    )
+  : 0;
+
+const bestScore = exams.length
+  ? Math.max(...exams.map(e =>
+      Math.round(
+        (Number(e.score) || 0) /
+        Math.max(Number(e.total) || 12, 1) * 100
+      )
+    ))
+  : 0;
+
 
 $('progressList').innerHTML = `
 <h3>📊 Learning Overview</h3>
