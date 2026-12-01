@@ -43,9 +43,32 @@ const bestScore = exams.length
 $('progressList').innerHTML = `
 <h3>📊 Learning Overview</h3>
 
-<div class="example">
+
+<div class="dms-stats-grid">
+
+  <div class="dms-stat">
+    <span>📚</span>
+    <h3>${completed}</h3>
+    <p>Lessons Practised</p>
+  </div>
+
+  <div class="dms-stat">
+    <span>🎯</span>
+    <h3>${exams.length}</h3>
+    <p>CBT Attempts</p>
+  </div>
+
+  <div class="dms-stat">
+    <span>🏆</span>
+    <h3>${averageScore}%</h3>
+    <p>Average Score</p>
+  </div>
+
+</div>
+
 <h2>${percent}% Complete</h2>
 <p>${completed} of ${total} lessons practised</p>
+<p>Best CBT Score: ${bestScore}%</p>
 
 <div class="bar">
 <span style="width:${percent}%"></span>
