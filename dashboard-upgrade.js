@@ -7,6 +7,7 @@ const scores = s.scores || {};
 const exams = s.exams || [];
 
 $('learner').value = s.name || '';
+const studentName = s.name || 'Learner';
 $('level').value = s.level || '';
 
 const total = DATA.reduce(
