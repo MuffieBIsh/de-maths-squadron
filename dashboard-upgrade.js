@@ -30,7 +30,6 @@ const averageScore = exams.length
       }, 0) / exams.length
     )
   : 0;
-
 const bestScore = exams.length
   ? Math.max(...exams.map(e =>
       Math.round(
@@ -39,7 +38,11 @@ const bestScore = exams.length
       )
     ))
   : 0;
-
+const performanceLevel =
+  averageScore >= 80 ? 'Excellent' :
+  averageScore >= 60 ? 'Proficient' :
+  averageScore >= 40 ? 'Developing' :
+  'Beginner';
 
 $('progressList').innerHTML = `
 <h2>Welcome back, ${studentName}! 👋</h2>
