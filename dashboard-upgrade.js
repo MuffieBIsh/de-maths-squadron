@@ -75,7 +75,7 @@ $('progressList').innerHTML = `
 <h2>${percent}% Complete</h2>
 <p>${completed} of ${total} lessons practised</p>
 <p>Best CBT Score: ${bestScore}%</p>
-
+<p>⭐ Performance Level: <strong>${performanceLevel}</strong></p>
 <div class="bar">
 <span style="width:${percent}%"></span>
 </div>
